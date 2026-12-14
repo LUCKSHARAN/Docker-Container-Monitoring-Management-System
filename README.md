@@ -38,20 +38,6 @@ Installation and Usage
 6. Open the application address displayed by Flask in a web browser.
 
 
-Project Structure
-docker_monitor_v3/
-├── app.py                 # Flask backend and Docker integration
-├── requirements.txt       # Python dependencies
-├── templates/
-│   └── index.html         # Dashboard template
-├── static/
-│   ├── app.js             # Dashboard logic and visualization
-│   └── style.css          # Interface styling
-├── .gitignore             # Version control exclusions
-└── README.md              # Project documentation
-The activity database is generated during application use and should not be committed to version control.
-
-
 Container Creation Workflow
 1. Enter a unique container name.
 2. Select an image category and Docker image.
