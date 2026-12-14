@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime databases
+*.sqlite3
+*.sqlite
+*.db
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
